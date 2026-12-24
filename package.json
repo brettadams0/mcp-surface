@@ -10,7 +10,10 @@
     "cli"
   ],
   "license": "MIT",
-  "author": "Brett Adams",
+  "author": {
+    "name": "Brett Adams",
+    "url": "https://brettadams.ca"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brettadams0/mcp-surface.git"
@@ -18,7 +21,7 @@
   "bugs": {
     "url": "https://github.com/brettadams0/mcp-surface/issues"
   },
-  "homepage": "https://github.com/brettadams0/mcp-surface#readme",
+  "homepage": "https://brettadams.ca/mcp-surface/",
   "type": "module",
   "bin": {
     "mcp-surface": "dist/cli.js"
